@@ -144,7 +144,32 @@ console.log(Jsuser.greetings1());
 console.log();
 
 // =============================================================================
-// 📌 5. MERGING OBJECTS (OBJECT.ASSIGN VS SPREAD)
+// 📌 5. OBJECT.GETOWNPROPERTYDESCRIPTOR() (HIDDEN PROPERTY SETTINGS)
+// =============================================================================
+// Every property in an object has 4 hidden settings (called a "descriptor"):
+//   1. value        -> The actual value of the property.
+//   2. writable     -> Can you change the value? (true / false)
+//   3. enumerable   -> Will it show up when you console the object? (true / false)
+//   4. configurable -> Can you delete the property or change these settings? (true / false)
+//
+// Object.getOwnPropertyDescriptor(obj, "key") shows you these 4 hidden settings.
+
+const chai = {
+    name: "Ginger Chai",
+    price: 250
+};
+
+console.log(Object.getOwnPropertyDescriptor(chai, "name"));
+// Output: { value: 'Ginger Chai', writable: true, enumerable: true, configurable: true }
+
+// Famous Example: Why can't we change Math.PI?
+console.log(Object.getOwnPropertyDescriptor(Math, "PI"));
+// Output: { value: 3.141592653589793, writable: false, enumerable: false, configurable: false }
+// Because writable, enumerable, and configurable are all `false`!
+console.log();
+
+// =============================================================================
+// 📌 6. MERGING OBJECTS (OBJECT.ASSIGN VS SPREAD)
 // =============================================================================
 
 const obj1 = {
@@ -178,7 +203,7 @@ console.log(obj3 == obj4);
 // It gives fales because the target is changed for both cases
 
 // =============================================================================
-// 📌 6. OBJECT REFERENCE EQUALITY (===)
+// 📌 7. OBJECT REFERENCE EQUALITY (===)
 // =============================================================================
 const object1 = { name: "Alice" };
 const object2 = { name: "Alice" };
@@ -196,7 +221,7 @@ console.log(obj5);
 console.log();
 
 // =============================================================================
-// 📌 7. ARRAY OF OBJECTS & OBJECT UTILITY METHODS (KEYS, VALUES, ENTRIES)
+// 📌 8. ARRAY OF OBJECTS & OBJECT UTILITY METHODS (KEYS, VALUES, ENTRIES)
 // =============================================================================
 console.log("How to take value from database (mIMP)");
 const user = [
@@ -227,7 +252,7 @@ console.log(Jsuser.hasOwnProperty('email')); // It checks that Jsuser have this 
 console.log();
 
 // =============================================================================
-// 📌 8. OBJECT DESTRUCTURING & ALIASING
+// 📌 9. OBJECT DESTRUCTURING & ALIASING
 // =============================================================================
 
 const course = {
@@ -278,7 +303,7 @@ console.log(Object.values(object)); // ["John", 25]
 console.log(Object.entries(object));// [["name", "John"], ["age", 25]]
 
 // =============================================================================
-// 📌 9. OVERRIDING OBJECT PROPERTIES (SPREAD OPERATOR)
+// 📌 10. OVERRIDING OBJECT PROPERTIES (SPREAD OPERATOR)
 // =============================================================================
 
 const Newobject = {
@@ -293,7 +318,7 @@ console.log(updatedObj);
 console.log();
 
 // =============================================================================
-// 📌 10. SHALLOW COPY VS DEEP COPY
+// 📌 11. SHALLOW COPY VS DEEP COPY
 // =============================================================================
 
 // 1. Shallow Copy (Spread Operator `...` or `Object.assign`):
@@ -334,7 +359,7 @@ console.log(deepCopy.address.city); // "Mumbai"
 console.log();
 
 // =============================================================================
-// 📌 11. OBJECT.CREATE() & PROTOTYPE-LESS OBJECTS (OBJECT.CREATE(NULL))
+// 📌 12. OBJECT.CREATE() & PROTOTYPE-LESS OBJECTS (OBJECT.CREATE(NULL))
 // =============================================================================
 // --- 1. Cannot Delete Properties Created via Object.create() ---
 // Case A (1st argument - Prototype): Properties live inside [[Prototype]], not directly on the object.
@@ -371,7 +396,7 @@ console.log(Object.prototype.hasOwnProperty.call(cleanObj, "name")); // true
 console.log();
 
 // =============================================================================
-// 📌 12. JSON (JAVASCRIPT OBJECT NOTATION) METHODS
+// 📌 13. JSON (JAVASCRIPT OBJECT NOTATION) METHODS
 // =============================================================================
 // JSON is a standard text-based format for representing structured data.
 // 1. JSON.stringify() -> Converts a JavaScript object into a JSON string.
@@ -410,7 +435,7 @@ const prettyJSON = JSON.stringify(gameSettings, null, 2);
 console.log(prettyJSON);
 
 // =============================================================================
-// 📌 13. HOW CONSTRUCTOR FUNCTION AND NORMAL FUNCTION CALL WORKS?
+// 📌 14. HOW CONSTRUCTOR FUNCTION AND NORMAL FUNCTION CALL WORKS?
 // =============================================================================
 // 📝 Naming Convention:
 // - Normal Functions: Use camelCase (e.g., calculateTotal(), getUserData())
@@ -444,7 +469,7 @@ console.log(userObj.lname);   // Output: "Singh"
 console.log(userObj.contact); // Output: 8687565786
 
 // =============================================================================
-// 📌 14. ES6 CLASS SYNTAX (MODERN REPLACEMENT FOR FUNCTION CONSTRUCTORS)
+// 📌 15. ES6 CLASS SYNTAX (MODERN REPLACEMENT FOR FUNCTION CONSTRUCTORS)
 // =============================================================================
 // ⚠️ Note: In modern JavaScript (ES6+), the old function constructor pattern is
 // legacy/replaced by the modern 'class' syntax (syntactic sugar over prototypes).
@@ -469,6 +494,7 @@ class ModernPerson {
 const person1 = new ModernPerson("Badshah", "Salamat", 564848894);
 console.log(person1.getFullName()); // Output: "Badshah Salamat"
 console.log(person1.getContact());  // Output: 564848894
+
 
 
 
