@@ -1,6 +1,6 @@
 # LeetCode Questions
 
-59 solved questions organized by topic. All solution files are JavaScript.
+61 solved questions organized by topic. All solution files are JavaScript.
 
 Click the problem name to open LeetCode or the solution file name to open its code. Complexity refers to the saved approach, excluding the result unless noted.
 
@@ -9,6 +9,7 @@ Click the problem name to open LeetCode or the solution file name to open its co
 | Problem | Solution | Time | Space |
 |---|---|---|---|
 | [1. Two Sum](https://leetcode.com/problems/two-sum/) | [001 - Two Sum.js](Topic%201%20-%20Arrays%20and%20Hashing/001%20-%20Two%20Sum.js) | O(n) average | O(n) |
+| [49. Group Anagrams](https://leetcode.com/problems/group-anagrams/) | [049 - Group Anagrams.js](Topic%201%20-%20Arrays%20and%20Hashing/049%20-%20Group%20Anagrams.js) | O(n k log k) average | O(n k) worst-case, including grouped result |
 | [136. Single Number](https://leetcode.com/problems/single-number/) | [136 - Single Number.js](Topic%201%20-%20Arrays%20and%20Hashing/136%20-%20Single%20Number.js) | O(n) average time | O(n) auxiliary space |
 | [169. Majority Element](https://leetcode.com/problems/majority-element/) | [169 - Majority Element.js](Topic%201%20-%20Arrays%20and%20Hashing/169%20-%20Majority%20Element.js) | O(n) time | O(1) auxiliary space |
 | [189. Rotate Array](https://leetcode.com/problems/rotate-array/) | [189 - Rotate Array.js](Topic%201%20-%20Arrays%20and%20Hashing/189%20-%20Rotate%20Array.js) | O(n) time | O(n) worst-case auxiliary space for the moved elements |
@@ -45,6 +46,7 @@ Click the problem name to open LeetCode or the solution file name to open its co
 
 | Problem | Solution | Time | Space |
 |---|---|---|---|
+| [238. Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | [238 - Product of Array Except Self.js](Topic%205%20-%20Prefix%20Sum/238%20-%20Product%20of%20Array%20Except%20Self.js) | O(n) time | O(1) auxiliary space excluding output |
 | [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | [303 - Range Sum Query - Immutable.js](Topic%205%20-%20Prefix%20Sum/303%20-%20Range%20Sum%20Query%20-%20Immutable.js) | O(n) construction, O(1) query time | O(n) auxiliary space |
 
 ## Topic 7 - Linked List and Cycle Detection
