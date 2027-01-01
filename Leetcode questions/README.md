@@ -33,7 +33,7 @@ Click the problem name to open LeetCode or the solution file name to open its co
 | [26. Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [026 - Remove Duplicates from Sorted Array.js](Arrays/Two%20Pointers/026%20-%20Remove%20Duplicates%20from%20Sorted%20Array.js) | O(n) time | O(1) auxiliary space |
 | [27. Remove Element](https://leetcode.com/problems/remove-element/) | [027 - Remove Element.js](Arrays/Two%20Pointers/027%20-%20Remove%20Element.js) | O(n) time | O(1) auxiliary space |
 | [125. Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | [125 - Valid Palindrome.js (three approaches)](Arrays/Two%20Pointers/125%20-%20Valid%20Palindrome.js) | O(n) time (all) | O(n) approaches 1-2; O(1) approach 3 |
-| [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [283 - Move Zeroes.js](Arrays/Two%20Pointers/283%20-%20Move%20Zeroes.js) | O(n) time | O(1) auxiliary space |
+| [283. Move Zeroes](https://leetcode.com/problems/move-zeroes/) | [283 - Move Zeroes.js (two approaches)](Arrays/Two%20Pointers/283%20-%20Move%20Zeroes.js) | O(n) time | O(1) auxiliary space |
 | [977. Squares of a Sorted Array](https://leetcode.com/problems/squares-of-a-sorted-array/) | [977 - Squares of a Sorted Array.js](Arrays/Two%20Pointers/977%20-%20Squares%20of%20a%20Sorted%20Array.js) | O(n) time | O(n) auxiliary space for the squared copy |
 
 ### Sliding Window
